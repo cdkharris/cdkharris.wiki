@@ -1,0 +1,1 @@
+I am using this wiki as a blog. See the list of pages on the right.
