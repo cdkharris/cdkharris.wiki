@@ -53,7 +53,7 @@ These are funders and project managers. They want some assurances that you're ma
 
 You should **prepare for the demo** before your presentation. Practice it so you know how long it takes and how to solve common hiccups. Set up for the demo before your presentation- not during. You may need to deploy a VM, download a repository, or run a script before you can get started. These may be necessary steps to obtain the result, but they're not the focus of your demo.
 
-Like a cooking show host, you should **prepare duplicates** if you need to cut out dead time or as a backup in case something goes wrong. If it takes 10 minutes to deploy the application, you should deploy it before your presentation. During your demo you should deploy a new, identical instance of the application to show how this is done, then switch over to the old one that you prepared beforehand to continue.
+Like a cooking show host, you should **prepare duplicates** if you need to cut out dead time or as a backup in case something goes wrong. If it takes 3 minutes for you to configure a deployment and 10 minutes of waiting to deploy the application, you should deploy it before your presentation. During your demo you should configure a new, identical deployment of the application to show how this is done, deploy it, then immediately switch over to the old one that you prepared beforehand to continue. And explain that this is what you've done.
 
 Lastly, **your team should support you!** With advance warning, you can ask for a "quiet day" when you need to give the demonstration- e.g. "Please hold off on network changes until 3pm." Get advice from them while you practice it; are your explanations easy to follow? Is your screen legible, and can the audience see your cursor, etc.
 
